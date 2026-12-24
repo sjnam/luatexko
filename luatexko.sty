@@ -212,7 +212,7 @@
 % dotemph
 \newcount\luatexkodotemphcount
 \def\dotemphraise{1ex }
-\edef\dotemphchar{\expandafter\noexpand\ifdefined\bfseries\bfseries\else\bf\fi ^^^^02d9}
+\edef\dotemphchar{\expandafter\noexpand\ifdefined\bfseries\bfseries\else\bf\fi \Uchar"02D9}
 \protected\def\dotemph#1{%
   \global\advance\luatexkodotemphcount\@ne
   \ifnum\luatexkodotemphcount=\@ne \directlua{ luatexko.activate"dotemph" }\fi
@@ -897,7 +897,7 @@
 \newfontfeature{InterCharPenalty}{intercharpenalty=#1}
 \newfontfeature{ReduceHangulSide}{reducehangulside={#1}}
 % italic correction
-\def\nocorrlist{,.^^^^3001^^^^3002^^^^ff0c^^^^ff0e^^^^ff61^^^^ff64}
+\edef\nocorrlist{,.\Uchar"3001\Uchar"3002\Uchar"FF0C\Uchar"FF0E\Uchar"FF61\Uchar"FF64}
 % package options
 \newif\if@hangul
 \newif\if@hanja
