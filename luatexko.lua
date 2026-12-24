@@ -255,7 +255,7 @@ local fontoptions = {
   reducehangulside = memo_per_font(function(fid)
     local val = option_in_font(fid, "reducehangulside")
     if val then
-      local t = val:explode",+"
+      local t = type(val) == "string" and val:explode",+" or {}
       t[1] = -(tonumber(t[1]) or 30) / 100
       t[2] = -(tonumber(t[2]) or 20) / 100
       return t

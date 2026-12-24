@@ -1,3 +1,10 @@
+202x-xx-xx	Dohyun Kim <nomosnomos at gmail com> Soojin Nam <jsunam at gmail com>
+
+	Version 6.1
+
+	* luatexko.lua:
+	- fix error upon `reducehangulside` with no value in plain TeX (#18)
+
 2026-12-10	Dohyun Kim <nomosnomos at gmail com> Soojin Nam <jsunam at gmail com>
 
 	Version 6.0
